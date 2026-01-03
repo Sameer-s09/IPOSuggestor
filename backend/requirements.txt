@@ -1,0 +1,15 @@
+# For web scraping and data processing
+requests
+pandas
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+pydantic
+python-dotenv
+scikit-learn
+pandas
+celery
+redis
+playwright
