@@ -1,0 +1,42 @@
+# Node
+node_modules/
+.npm/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.pid
+
+# Misc
+*.sqlite3
+*.db
+
+# Ignore frontend build artifacts
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# Ignore large binaries
+*.node
